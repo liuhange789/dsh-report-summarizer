@@ -1,0 +1,4 @@
+# Cordis Framework Patch Declaration for dsh-report-summarizer
+- insert:
+    - id: "dsh-report-summarizer"
+      name: "dsh-report-summarizer"

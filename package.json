@@ -1,0 +1,71 @@
+{
+  "name": "dsh-report-summarizer",
+  "version": "1.0.0",
+  "description": "车间报工日报汇总 — 批量拖入微信群里的报工、领料、巡检照片，本地 OCR 后按工厂字段映射，先以待确认状态展示，勾选修正后输出 Markdown 日报与 CSV。图片不出本机。",
+  "author": "liuhange789",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/liuhange789/dsh-report-summarizer.git"
+  },
+  "homepage": "https://github.com/liuhange789/dsh-report-summarizer",
+  "bugs": {
+    "url": "https://github.com/liuhange789/dsh-report-summarizer/issues"
+  },
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/**/*.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.19.0",
+    "dsh": ">=0.2.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=1 test/*.test.js",
+    "pack:check": "npm pack --dry-run"
+  },
+  "dependencies": {
+    "@tesseract.js-data/chi_sim": "^1.0.0",
+    "tesseract.js": "^7.0.0"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "dsh",
+    "ocr",
+    "tesseract",
+    "local-first",
+    "privacy",
+    "workshop",
+    "manufacturing",
+    "daily-report",
+    "csv",
+    "markdown",
+    "车间",
+    "报工",
+    "领料",
+    "日报",
+    "本地OCR",
+    "制造业"
+  ]
+}
